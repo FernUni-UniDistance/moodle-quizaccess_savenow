@@ -55,6 +55,16 @@ The plugin stores no personal data: only one setting per quiz.
 - PHPUnit: `vendor/bin/phpunit --testsuite quizaccess_savenow_testsuite`.
 - Behat: `vendor/bin/behat --tags=@quizaccess_savenow`.
 
+## Changes
+
+### 1.1.0 (2026-12-02)
+
+- French and German translations.
+
+### 1.0.0 (2026-11-04)
+
+- First release.
+
 ## License
 
 2026 UniDistance Suisse
